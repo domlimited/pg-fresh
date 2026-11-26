@@ -12,7 +12,7 @@
 // Bundles the real protocol.ts on the fly (rather than testing a copy of the
 // logic) and runs it against a throwaway userData dir, so the operator's own
 // library and settings are never touched.
-
+ 
 const { execFileSync } = require('child_process')
 const { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } = require('fs')
 const { tmpdir } = require('os')
